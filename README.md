@@ -2,11 +2,11 @@
 
 # Yogesh Padwal
 
-### Building Tech Verdict India — real prices, honest verdicts
+### Independent builder from Maharashtra, India 🇮🇳
 
-I build tools that help people in India buy tech with confidence:
-every price with its **source and date**, every store **checked for genuineness**,
-and one clear **BUY / WAIT / SKIP** verdict. No affiliate links. No paid placements.
+I build my own products — price trackers, AI companions, Android apps,
+trading research and original video channels. One rule across everything:
+**never invent a number, never fake a result.**
 
 [![X](https://img.shields.io/badge/X-@TechVerdictIN-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/TechVerdictIN)
 [![Instagram](https://img.shields.io/badge/Instagram-@techverdict.india-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/techverdict.india)
@@ -17,36 +17,42 @@ and one clear **BUY / WAIT / SKIP** verdict. No affiliate links. No paid placeme
 
 ---
 
-## 🖥️ What I'm building
+## 🚀 What I'm building
 
-### [Tech Verdict India — PC Price Tracker](https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/)
-**1,287 PC parts · 40 Indian stores · 9,800+ dated price records**
+### 🖥️ Tech Verdict India — honest tech prices for India
+- **[PC Price Tracker](https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/)** — 1,287 PC parts, 40 genuineness-audited Indian stores, 9,800+ dated price records, BUY/WAIT/SKIP verdicts from real history, Game-First Build Finder, free Open Price API + dataset, PWA in English/Hindi/Marathi. No affiliate links, no paid placements.
+- **[Gadget Price Tracker](https://yogeshpadwal16.github.io/tech-verdict-india-gadget-price-tracker/)** — smartphones, audio, smartwatches, TVs, tablets: exact-variant prices from big stores only, with history and honest verdicts.
+- **[@TechVerdictIN](https://x.com/TechVerdictIN)** — daily tech launches, leaks and India pricing with a clear verdict.
 
-- Prices checked daily from genuine Indian stores — unverifiable stores are removed, not listed
-- **Store Trust Score** — every store audited and labelled Trusted or Caution, with reasons
-- **BUY / WAIT / SKIP** verdicts from recorded price history, never from inflated MRPs
-- **Game-First Build Finder** — pick a game, resolution and FPS target; get the cheapest compatible build from real tracked parts
-- AI VRAM checker, bijli (electricity) cost calculator, UPS sizing, upgrade-cost calculator
-- **Free Open Price API + CSV dataset** — developers and students can use the data, no key needed
-- Works as a PWA, in English, Hindi and Marathi
+### 🤖 Puffles — personal AI companion
+A warm, expressive AI companion with its own animated avatar — designed to feel
+alive, not like a chatbot sticker. Windows-first, built from scratch, avatar
+artwork protected exactly as designed. *(In development)*
 
-### [Tech Verdict India — Gadget Price Tracker](https://yogeshpadwal16.github.io/tech-verdict-india-gadget-price-tracker/)
-Smartphones, audio, smartwatches, TVs, tablets and more — exact-variant prices
-from big stores only, with price history and the same honest verdicts.
+### 📱 Android apps
+- **Trinetra** — parental-control app built for my own family first: live screen/camera with full Android consent and indicators, never bypassed. *(Private)*
+- **Vayu VPN** — personal VPN, India (Mumbai) server first.
+- **Essential Space clone** — a personal second-memory app for Nothing Phone 2, which never got the official feature. *(In development)*
 
-### Also in the workshop
-- **Puffles** — a personal AI companion with an expressive animated avatar (in development)
-- **Trinetra** — an Android parental-control app (private)
-- **AlphaTradeAI** — trading research, paper-only, with strict safety governance (private)
+### 📈 AlphaTradeAI — trading research
+Systematic trading research with strict safety governance: paper-only,
+audited code, no live orders without proof of a genuine edge. If the data
+says no edge, the answer is no trade. *(Private)*
+
+### 🎬 Original video channels
+- **AtlasAether** — Hindi science documentaries with natural narration.
+- **Twisthaven Tales** — original short stories: *"Every Story Has a Soul."*
+- **Shekru / Bholu Bhai** — original cute-character and comedy series in the making.
 
 ---
 
 ## 🧭 Principles I don't break
 
-1. **Never invent a number.** If a price can't be verified, it isn't published.
+1. **Never invent a number.** If it can't be verified, it isn't published.
 2. **Source + date on every price.** Stale data is shown as stale, never hidden.
 3. **No store pays for placement.** Trust is the product.
 4. **Corrections are public.** When something is wrong, it gets fixed and noted.
+5. **Zero-cost first.** Build it free, prove it works, then scale.
 
 ---
 
@@ -61,8 +67,9 @@ from big stores only, with price history and the same honest verdicts.
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 
-Static-first, zero-cost architecture: GitHub Pages + GitHub Actions for daily
-data refresh, no servers to maintain, everything open where it can be.
+Static-first, zero-cost architecture where it fits: GitHub Pages + GitHub
+Actions for daily data refresh, no servers to maintain, everything open
+where it can be.
 
 ---
 
@@ -73,12 +80,10 @@ price-verification help, store-genuineness evidence, and Hindi/Marathi
 translations. Start with the
 [good first issues](https://github.com/yogeshpadwal16/tech-verdict-india-pc-price-tracker/issues).
 
-One rule above all: **never invent a number.**
-
 ---
 
 <div align="center">
 
-*From Maharashtra, India 🇮🇳 · Building in public, one verified price at a time*
+*Building my own things, in public — one verified result at a time*
 
 </div>
