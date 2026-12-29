@@ -4,8 +4,8 @@
 
 ### Independent builder from Maharashtra, India 🇮🇳
 
-I build my own products — price trackers, AI companions, Android apps,
-trading research and original video channels. One rule across everything:
+I build my own products — across price tracking, AI companions, Android apps,
+trading research and original video. One rule across everything:
 **never invent a number, never fake a result.**
 
 [![X](https://img.shields.io/badge/X-@TechVerdictIN-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/TechVerdictIN)
@@ -17,32 +17,13 @@ trading research and original video channels. One rule across everything:
 
 ---
 
-## 🚀 What I'm building
+## 🚀 What I build
 
-### 🖥️ Tech Verdict India — honest tech prices for India
-- **[PC Price Tracker](https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/)** — 1,287 PC parts, 40 genuineness-audited Indian stores, 9,800+ dated price records, BUY/WAIT/SKIP verdicts from real history, Game-First Build Finder, free Open Price API + dataset, PWA in English/Hindi/Marathi. No affiliate links, no paid placements.
-- **[Gadget Price Tracker](https://yogeshpadwal16.github.io/tech-verdict-india-gadget-price-tracker/)** — smartphones, audio, smartwatches, TVs, tablets: exact-variant prices from big stores only, with history and honest verdicts.
-- **[@TechVerdictIN](https://x.com/TechVerdictIN)** — daily tech launches, leaks and India pricing with a clear verdict.
-
-### 🤖 Puffles — personal AI companion
-A warm, expressive AI companion with its own animated avatar — designed to feel
-alive, not like a chatbot sticker. Windows-first, built from scratch, avatar
-artwork protected exactly as designed. *(In development)*
-
-### 📱 Android apps
-- **Trinetra** — parental-control app built for my own family first: live screen/camera with full Android consent and indicators, never bypassed. *(Private)*
-- **Vayu VPN** — personal VPN, India (Mumbai) server first.
-- **Essential Space clone** — a personal second-memory app for Nothing Phone 2, which never got the official feature. *(In development)*
-
-### 📈 AlphaTradeAI — trading research
-Systematic trading research with strict safety governance: paper-only,
-audited code, no live orders without proof of a genuine edge. If the data
-says no edge, the answer is no trade. *(Private)*
-
-### 🎬 Original video channels
-- **AtlasAether** — Hindi science documentaries with natural narration.
-- **Twisthaven Tales** — original short stories: *"Every Story Has a Soul."*
-- **Shekru / Bholu Bhai** — original cute-character and comedy series in the making.
+- **Price trackers for India** — PC parts and gadgets from genuineness-audited Indian stores, every price with source + date, BUY/WAIT/SKIP verdicts from real history, free open data. No affiliate links, no paid placements. *(Pinned below)*
+- **AI companions** — expressive, warm personal AI with animated avatars, designed to feel alive rather than like a chatbot.
+- **Android apps** — family safety, privacy tools and personal utilities, built for my own family first, with full platform consent and indicators never bypassed.
+- **Trading research** — systematic, paper-only, with strict safety governance. If the data says no edge, the answer is no trade.
+- **Original video** — Hindi science documentaries, short stories and character series, written and produced end to end.
 
 ---
 
@@ -75,10 +56,9 @@ where it can be.
 
 ## 🤝 Contributing
 
-The trackers are open source (MIT) and welcome contributors — especially
+My public trackers are open source (MIT) and welcome contributors — especially
 price-verification help, store-genuineness evidence, and Hindi/Marathi
-translations. Start with the
-[good first issues](https://github.com/yogeshpadwal16/tech-verdict-india-pc-price-tracker/issues).
+translations. Start with the good first issues in the pinned repositories.
 
 ---
 
